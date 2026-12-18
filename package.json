@@ -3,11 +3,20 @@
   "displayName": "Melas",
   "description": "An ultra-minimalist, stress-free, distraction-free dark theme for developers who know how to code blind.",
   "version": "0.1.0",
+  "icon": "melas.png",
   "engines": {
     "vscode": "^1.150.0"
   },
   "categories": [
     "Themes"
+  ],
+  "keywords": [
+  "black",
+  "void",
+  "vantablack",
+  "dark theme",
+  "pitch black",
+  "blind"
   ],
   "contributes": {
     "themes": [
