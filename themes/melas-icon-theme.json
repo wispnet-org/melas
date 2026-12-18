@@ -1,0 +1,13 @@
+{
+  "iconDefinitions": {
+    "void": {
+      "fontCharacter": " ",
+      "fontColor": "#000000"
+    }
+  },
+  "file": "void",
+  "folder": "void",
+  "folderExpanded": "void",
+  "rootFolder": "void",
+  "rootFolderExpanded": "void"
+}

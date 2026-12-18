@@ -1,0 +1,33 @@
+{
+  "name": "melas",
+  "displayName": "Melas",
+  "description": "An ultra-minimalist, stress-free, distraction-free dark theme for developers who know how to code blind.",
+  "version": "0.1.0",
+  "engines": {
+    "vscode": "^1.150.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Melas",
+        "uiTheme": "vs-dark",
+        "path": "./themes/melas-color-theme.json"
+      },
+      {
+      "label": "Melas (0^6)",
+      "uiTheme": "vs-dark",
+      "path": "./themes/melas-06-color-theme.json"
+      }
+  ],
+        "iconThemes": [
+      {
+        "id": "melas-icons",
+        "label": "Melas Icons",
+        "path": "./themes/melas-icon-theme.json"
+      }
+    ]
+  }
+}
