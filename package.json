@@ -5,6 +5,10 @@
   "version": "0.1.0",
   "publisher": "wispnet",
   "icon": "melas.png",
+  "main": "./extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
   "repository": {
     "type": "git",
     "url": "https://github.com/wispnet-org/melas"
