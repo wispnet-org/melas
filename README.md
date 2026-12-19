@@ -26,6 +26,7 @@ The first of its kind, Melas lets you code without having to see errors, files, 
 
 ## Known Issues
 
-No known issues.
+- Some Markdown formatting fails to be fully darkened.
+- Some active filepath UI icons refuse to be darkened.
 
-Found one? Report it on [GitHub](https://github.com/wispnet-org/melas/issues/).
+Found a new one? Report it on [GitHub](https://github.com/wispnet-org/melas/issues/).
