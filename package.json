@@ -53,6 +53,9 @@
         "label": "Melas Icons",
         "path": "./themes/melas-icon-theme.json"
       }
+    ],
+    "markdown.previewStyles": [
+    "./markdown-melas.css"
     ]
   }
 }
