@@ -1,6 +1,6 @@
-# melas
+# Melas
 Ever been stressed with too many lines, errors, and files yelling at you?  
-This is the solution!
+This is for you!
 
 ## The best way to code.
 
@@ -18,7 +18,7 @@ The first of its kind, Melas lets you code without having to see errors, files, 
 ### ***Melas: for developers who code blind.***
 
 ---
-#### **Disclaimer:** in order to escape the Melas theme(s), memorize `Cmd+K Cmd+T` on Mac or `Ctrl+K Ctrl+T` on Windows & Linux, and navigate using the `⬆` and `⬇` arrow keys until you can see again.
+#### **Disclaimer:** in order to escape the Melas theme(s), memorize `Cmd+K Cmd+T` on Mac or `Ctrl+K Ctrl+T` on Windows & Linux, and navigate using the `⬆` and `⬇` arrow keys to change themes until you can see again. Ensure you know how to do this so you don't get softlocked by blindness.
 
 <sup>§</sup>note: this version may feel unresponsive because you can't see anything, but I assure you it works.
 
