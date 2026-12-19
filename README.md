@@ -21,3 +21,11 @@ The first of its kind, Melas lets you code without having to see errors, files, 
 #### **Disclaimer:** in order to escape the Melas theme(s), memorize `Cmd+K Cmd+T` on Mac or `Ctrl+K Ctrl+T` on Windows & Linux, and navigate using the `⬆` and `⬇` arrow keys until you can see again.
 
 <sup>§</sup>note: this version may feel unresponsive because you can't see anything, but I assure you it works.
+
+---
+
+## Known Issues
+
+No known issues.
+
+Found one? Report it on [GitHub](https://github.com/wispnet-org/melas/issues/).
