@@ -3,9 +3,14 @@
   "displayName": "Melas",
   "description": "An ultra-minimalist, stress-free, distraction-free dark theme for developers who know how to code blind.",
   "version": "0.1.0",
+  "publisher": "wispnet",
   "icon": "melas.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wispnet-org/melas"
+  },
   "engines": {
-    "vscode": "^1.150.0"
+    "vscode": "^1.80.0"
   },
   "categories": [
     "Themes"
