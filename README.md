@@ -1,16 +1,23 @@
-# melas README
+# melas
+Ever been stressed with too many lines, errors, and files yelling at you?  
+This is the solution!
 
-## Working with Markdown
+## The best way to code.
 
-You can author your README using Visual Studio Code. Here are some useful editor keyboard shortcuts:
+Imagine the most stress-free coding environment that you can.  
+Now take a look at Melas:
 
-* Split the editor (`Cmd+\` on macOS or `Ctrl+\` on Windows and Linux).
-* Toggle preview (`Shift+Cmd+V` on macOS or `Shift+Ctrl+V` on Windows and Linux).
-* Press `Ctrl+Space` (Windows, Linux, macOS) to see a list of Markdown snippets.
+![Melas Theme Preview](assets/readme-1.png)
+<sup>`Yes, it's supposed to look like that.`</sup>  
+The first of its kind, Melas lets you code without having to see errors, files, or lines so that you can code in peace.
 
-## For more information
+### Variants
+* **Melas** – Just `#000000` with visible line selection and cursors for basic usability.
+* **Melas (0^6)** – Just `#000000`. On everything possible.<sup>§</sup>
 
-* [Visual Studio Code's Markdown Support](http://code.visualstudio.com/docs/languages/markdown)
-* [Markdown Syntax Reference](https://help.github.com/articles/markdown-basics/)
+### ***Melas: for developers who code blind.***
 
-**Enjoy!**
+---
+#### **Disclaimer:** in order to escape the Melas theme(s), memorize `Cmd+K Cmd+T` on Mac or `Ctrl+K Ctrl+T` on Windows & Linux, and navigate using the `⬆` and `⬇` arrow keys until you can see again.
+
+<sup>§</sup>note: this version may feel unresponsive because you can't see anything, but I assure you it works.
